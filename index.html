@@ -1,0 +1,187 @@
+<!-- Korean Learning App Project Structure
+Files included in this document:
+1. index.html (Home Page)
+2. styles.css (Shared Styling)
+3. numbers.html
+4. hangul.html
+5. common_phrases.html
+6. foreigner_phrases.html
+7. quiz.html
+-->
+
+<!-- ===================== -->
+<!--       styles.css      -->
+<!-- ===================== -->
+<style>
+    body {
+        background: #ffd9e8;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    header {
+        padding: 20px;
+        background: #ffb3ce;
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    a {
+        text-decoration: none;
+        color: #fff;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .card {
+        background: #ffbad6;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        font-size: 20px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        background: #ff9fc8;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+
+    .content-box {
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .quiz-container {
+        padding: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        background: #ff7eb8;
+        color: white;
+        font-size: 18px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background: #ff5fa3;
+        cursor: pointer;
+    }
+</style>
+
+
+<!-- ===================== -->
+<!--       index.html       -->
+<!-- ===================== -->
+<div>
+<header>Korean Learning App</header>
+
+<div class="menu">
+    <a href="numbers.html"><div class="card">Numbers</div></a>
+    <a href="hangul.html"><div class="card">Hangul Basics</div></a>
+    <a href="common_phrases.html"><div class="card">Common Phrases</div></a>
+    <a href="foreigner_phrases.html"><div class="card">Phrases for Foreigners</div></a>
+    <a href="quiz.html"><div class="card">Quiz</div></a>
+</div>
+</div>
+
+
+<!-- ===================== -->
+<!--     numbers.html      -->
+<!-- ===================== -->
+<div>
+<header>Numbers in Korean</header>
+<div class="content-box">
+<h2>Numbers 1–10</h2>
+<p>1 — 하나 (hana)<br>2 — 둘 (dul)<br>3 — 셋 (set)<br>4 — 넷 (net)<br>5 — 다섯 (daseot)<br>6 — 여섯 (yeoseot)<br>7 — 일곱 (ilgop)<br>8 — 여덟 (yeodeol)<br>9 — 아홉 (ahop)<br>10 — 열 (yeol)</p>
+</div>
+<a href="index.html"><button>Back</button></a>
+</div>
+
+
+<!-- ===================== -->
+<!--     hangul.html       -->
+<!-- ===================== -->
+<div>
+<header>Hangul Basics</header>
+<div class="content-box">
+<h2>Consonants (자음)</h2>
+<p>ㄱ g/k · ㄴ n · ㄷ d/t · ㄹ r/l · ㅁ m · ㅂ b/p · ㅅ s · ㅇ ng/silent</p>
+
+<h2>Vowels (모음)</h2>
+<p>ㅏ a · ㅑ ya · ㅓ eo · ㅕ yeo · ㅗ o · ㅛ yo · ㅜ u · ㅠ yu · ㅡ eu · ㅣ i</p>
+</div>
+<a href="index.html"><button>Back</button></a>
+</div>
+
+
+<!-- =============================== -->
+<!--     common_phrases.html        -->
+<!-- =============================== -->
+<div>
+<header>Common Korean Phrases</header>
+<div class="content-box">
+<p>Hello — 안녕하세요 (annyeonghaseyo)<br>
+Thank you — 감사합니다 (gamsahamnida)<br>
+Sorry — 미안해요 (mianhaeyo)<br>
+Yes — 네 (ne)<br>
+No — 아니요 (aniyo)</p>
+</div>
+<a href="index.html"><button>Back</button></a>
+</div>
+
+
+<!-- ===================================== -->
+<!--     foreigner_phrases.html           -->
+<!-- ===================================== -->
+<div>
+<header>Phrases for Foreigners</header>
+<div class="content-box">
+<p>I can't speak Korean well — 한국어 잘 못해요<br>
+Please speak slowly — 천천히 말해주세요<br>
+How much is this? — 이거 얼마예요?<br>
+Where is the subway? — 지하철 어디예요?</p>
+</div>
+<a href="index.html"><button>Back</button></a>
+</div>
+
+
+<!-- ===================== -->
+<!--       quiz.html       -->
+<!-- ===================== -->
+<div>
+<header>Quick Korean Quiz</header>
+<div class="quiz-container">
+<p id="question">What is 'Hello' in Korean?</p>
+<button onclick="checkAnswer('a')">안녕하세요</button><br>
+<button onclick="checkAnswer('b')">사랑해</button><br>
+<button onclick="checkAnswer('c')">좋아요</button>
+
+<p id="result" style="font-size:22px; margin-top:15px;"></p>
+</div>
+<a href="index.html"><button>Back</button></a>
+
+<script>
+function checkAnswer(answer) {
+    if (answer === 'a') {
+        document.getElementById('result').innerText = 'Correct! 💗';
+    } else {
+        document.getElementById('result').innerText = 'Wrong! Try again 💕';
+    }
+}
+</script>
+</div>
